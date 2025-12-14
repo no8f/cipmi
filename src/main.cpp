@@ -3,8 +3,11 @@
 #include <cpp-terminal/terminal.hpp>
 #include <iostream>
 
+#define PI 3.14152
+
 int main()
 {
-	std::cout << Term::color_fg(Term::Color::Name::Red) << "Hello world !" << color_fg(Term::Color::Name::Default) << std::endl;
+//Hallo
+	std::cout << PI << std::endl;
 	return 0;
 }
